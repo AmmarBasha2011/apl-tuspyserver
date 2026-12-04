@@ -1,0 +1,20 @@
+{
+  "name": "tuspyserver",
+  "package": "tuspyserver",
+  "version": "1.0.0",
+  "title": "مكتبة tuspyserver — مكتبة tuspyserver للغة APL للغة APL",
+  "description": "مكتبة tuspyserver للغة APL. كلمات عربية للغة APL تلف حزمة tuspyserver.",
+  "entry": "tuspyserver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tuspyserver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tuspyserver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tuspyserver"
+}
